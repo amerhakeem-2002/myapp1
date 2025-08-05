@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#C7B798"
+    tools:context=".MainActivity6">
+
+    <!-- العنوان -->
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="قائمة الطعام"
+        android:textStyle="bold"
+        android:textSize="40sp"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+
+    <ImageView
+        android:id="@+id/imgBurger"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:contentDescription="برجر"
+        android:src="@drawable/logo2"
+        app:layout_constraintTop_toBottomOf="@id/titleText"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="32dp" />
+
+    <TextView
+        android:id="@+id/nameBurger"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="برجر لحم"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@id/imgBurger"
+        app:layout_constraintTop_toTopOf="@id/imgBurger"
+        android:layout_marginStart="16dp" />
+
+    <TextView
+        android:id="@+id/priceBurger"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="25 شيكل"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/nameBurger"
+        app:layout_constraintTop_toBottomOf="@id/nameBurger" />
+
+
+    <ImageView
+        android:id="@+id/imgPizza"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:contentDescription="بيتزا"
+        android:src="@drawable/logo1"
+        app:layout_constraintTop_toBottomOf="@id/imgBurger"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:id="@+id/namePizza"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="بيتزا"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@id/imgPizza"
+        app:layout_constraintTop_toTopOf="@id/imgPizza"
+        android:layout_marginStart="16dp" />
+
+    <TextView
+        android:id="@+id/pricePizza"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="16 شيكل"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/namePizza"
+        app:layout_constraintTop_toBottomOf="@id/namePizza" />
+
+
+    <ImageView
+        android:id="@+id/imgShawarma"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:contentDescription="شاورما"
+        android:src="@drawable/logo4"
+        app:layout_constraintTop_toBottomOf="@id/imgPizza"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:id="@+id/nameShawarma"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="شاورما"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@id/imgShawarma"
+        app:layout_constraintTop_toTopOf="@id/imgShawarma"
+        android:layout_marginStart="16dp" />
+
+    <TextView
+        android:id="@+id/priceShawarma"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="18 شيكل"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/nameShawarma"
+        app:layout_constraintTop_toBottomOf="@id/nameShawarma" />
+
+
+    <ImageView
+        android:id="@+id/imgFries"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:contentDescription="بطاطا"
+        android:src="@drawable/logo3"
+        app:layout_constraintTop_toBottomOf="@id/imgShawarma"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:id="@+id/nameFries"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="بطاطا مقلية"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toEndOf="@id/imgFries"
+        app:layout_constraintTop_toTopOf="@id/imgFries"
+        android:layout_marginStart="16dp" />
+
+    <TextView
+        android:id="@+id/priceFries"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="8 شيكل"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/nameFries"
+        app:layout_constraintTop_toBottomOf="@id/nameFries" />
+
+    <Button
+        android:id="@+id/btnback"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/white"
+        android:text="a"
+        android:textColor="@color/black"
+        android:textSize="25dp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="MissingConstraints" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
